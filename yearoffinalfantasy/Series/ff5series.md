@@ -8,7 +8,7 @@ permalink: /yearoffinalfantasy/ff5series/
 
 *Final Fantasy V* is the first game in the series to really reach into a multimedia experience. I recall hearing in the late 90's about the Final Fantasy anime, and thinking hack I think I actually watched the animated sequel before playing Final Fantasy V because I had no idea it was even related at all.
 
-Final Fantasy V was first released for the Super Famicom, and we didn't get it in the west until it was ported as part of a collection on the Playstation. FF5 returned the job system from FF3 back into the series and experimented with new mechanics such as having jobs provide additional abilities that can be equipped, mixing and matching abilities. It was one of those "secret" FInal Fantasy games that I heard people sometimes mention, along with the Famicon FF2 and FF3.
+Final Fantasy V was first released for the Super Famicom, and we didn't get it in the west until it was ported as part of a collection on the Playstation. FF5 returned the job system from FF3 back into the series and experimented with new mechanics such as having jobs provide additional abilities that can be equipped, mixing and matching abilities. It was one of those "secret" Final Fantasy games that I heard people sometimes mention, along with the Famicon FF2 and FF3.
 
 This is a list of some of the ports available for Final Fantasy V:
 
