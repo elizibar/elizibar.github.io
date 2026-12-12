@@ -68,7 +68,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - **Final Fantasy VII: The Man in the Black Cloak**
 - **Final Fantasy VII: The Cetran Legacy**
 
-### Final Fantasy VIII
+### [Final Fantasy VIII](/yearoffinalfantasy/ff8series/)
 - [Final Fantasy VIII Remastered](/yearoffinalfantasy/ff8r/)
 - **SeeD: The Beginning** (M. J. Gallagher)
 
