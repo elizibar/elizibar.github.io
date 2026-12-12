@@ -17,7 +17,7 @@ The Legend of the Crystals (gonna call it FFLOC) is fun, a bit fluffy and not pa
 
 I have a recollection of seeing it in a video store in the late 90s, and talking to Oronjoker he remembers that too. Though he remembers it being a fandub or fansub instead of the official English dub.
 
-Let's step back for a second, because I did just jump deep into this. Final Fantasy: Legend of the Crystals is the first direct sequel to any Final Fantasy story. FFLOC is a four part OVA released ion the mid 90's, and set about 200 years after the events of Final Fantasy 5. It follows the adventures of the descendants of some of the FF5 cast as they save the world from a new threat.
+Let's step back for a second, because I did just jump deep into this. Final Fantasy: Legend of the Crystals is the first direct sequel to any Final Fantasy story. FFLOC is a four part OVA released in the mid 90's, and set about 200 years after the events of Final Fantasy 5. It follows the adventures of the descendants of some of the FF5 cast as they save the world from a new threat.
 
 My impression from watching the show in the early 00s was that I didn't care for it too much. It seemed a little too jokey. I don't remember the animation looking great. And it didn't make a lot of sense to me at the time.
 
