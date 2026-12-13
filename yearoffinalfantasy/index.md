@@ -133,8 +133,8 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - **Final Fantasy Crystal Chronicles**
 - **Final Fantasy Crystal Chronicles: Remastered Edition**
 
-### Final Fantasy Mystic Quest
-- Final Fantasy Mystic Quest
+### [Final Fantasy Mystic Quest](/yearoffinalfantasy/ffmqseries/)
+- [Final Fantasy Mystic Quest](/yearoffinalfantasy/ffmq/)
 
 ### Final Fantasy Resonance
 - Final Fantasy Resonance Demo
