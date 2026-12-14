@@ -82,8 +82,8 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 ### Final Fantasy XI
 - **Final Fantasy XI**
 
-### Final Fantasy XII
-- Final Fantasy XII: The Zodiac Age]
+### [Final Fantasy XII](/yearoffinalfantasy/ff12series/)
+- [Final Fantasy XII: The Zodiac Age](/yearoffinalfantasy/ff12/)
 - **Final Fantasy XII: Revenant Wings**
 
 ### Ivalice Alliance
