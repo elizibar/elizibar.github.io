@@ -12,7 +12,7 @@ The original SNES release, like FF4, was heavily edited by Ted Woolsey to meet N
 
 Here are some of the ports of the game. One thing I do remember also, this might be one of the first times a console game got an update. The original cartridge on the SNES had a bug relating to one of the characters when using an ability. Square released an updated cartridge in later production runs that fixed that bug.
 
-- **Super Famicom / SNES** (April 2, 1994 Japan / October 11, 1994 North America) - This is original game, with localization differences between FF6 Japan and FF3 US.
+- **Super Famicom / SNES** (April 2, 1994 Japan / October 11, 1994 North America) - This is the original game, with localization differences between FF6 Japan and FF3 US.
 - **PlayStation** (1999) - The first time the game was released outside Japan under its correct name/number. This version added FMVs.
 - **Game Boy Advance - Final Fantasy VI Advance** (2006-2007) - This version added bonus content like new Espers and a dungeon.
 - **Mobile / iOS / Android / PC** (2014-2015)
