@@ -4,6 +4,11 @@ layout: default
 permalink: /yearoffinalfantasy/ff5loc/
 ---
 
+<figure style="float: right; margin: 0 0 20px 20px; width: 260px;">
+  <img src="/assets/images/FF/ffloc.gif" alt="Rouge from Legend of the Crystals" style="width: 100%; border-radius: 8px;">
+  <figcaption><strong>Redraw of Rouge's portrait on the Final Fantasy Fandom Wiki</strong><br>From Final Fantasy: Legend of the Crystals</figcaption>
+</figure>
+
 # Final Fantasy: Legend of the Crystals
 
 **System**: OVA (VHS)  

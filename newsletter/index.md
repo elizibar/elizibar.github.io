@@ -12,6 +12,9 @@ A place to ramble about games, streams, movies, and whatever else without it get
 
 ## Issues
 
+* **[Issue 5 - Too Much Final Fantasy](/newsletter/2026-12-16-issue-5)** December 16, 2026
+  Let's explore just how much Final Fantasy media I am presently consuming.
+  
 * **[Issue 4 - Late Edition](/newsletter/2026-12-9-issue-4)** - December 9, 2026
   Wednesday snuck up on me this week. Checking in on Final Fantasy IX, planning next year's FEARtober, and caught some good TV. Please don't judge me too hard for not being able to draw a sea dragon.
   
