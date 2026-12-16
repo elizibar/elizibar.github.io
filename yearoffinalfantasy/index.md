@@ -30,8 +30,8 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - [Final Fantasy V Pixel Remaster](/yearoffinalfantasy/ff5pr/)
 - [Final Fantasy: Legend of the Crystals](/yearoffinalfantasy/ff5loc/)
 
-### Final Fantasy VI
-- Final Fantasy VI Pixel Remaster
+### [Final Fantasy VI](/yearoffinalfantasy/ff6series/)
+- [Final Fantasy VI Pixel Remaster](/yearoffinalfantasy/ff6pr/)
 
 ### Final Fantasy VII
 **Compilation**
