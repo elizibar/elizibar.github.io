@@ -33,7 +33,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 ### [Final Fantasy VI](/yearoffinalfantasy/ff6series/)
 - [Final Fantasy VI Pixel Remaster](/yearoffinalfantasy/ff6pr/)
 
-### Final Fantasy VII
+### [Final Fantasy VII](/yearoffinalfantasy/ff7series/)
 **Compilation**
 - **Final Fantasy VII** PSX Release
 - Before Crisis: Final Fantasy VII]
@@ -53,7 +53,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - Final Fantasy VII Ever Crisis
 
 **Remake project**
-- Final Fantasy VII Remake
+- [Final Fantasy VII Remake](/yearoffinalfantasy/ff7remake/)
 - **Final Fantasy VII Remake Intergrade**
 - Final Fantasy VII Remake: Traces of Two Pasts
 - **Final Fantasy VII Rebirth**
