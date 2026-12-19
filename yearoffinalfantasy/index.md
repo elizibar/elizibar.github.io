@@ -36,11 +36,11 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 ### [Final Fantasy VII](/yearoffinalfantasy/ff7series/)
 **Compilation**
 - **Final Fantasy VII** PSX Release
-- Before Crisis: Final Fantasy VII]
+- [Before Crisis: Final Fantasy VII](/yearoffinalfantasy/ff7bc/)
 - Final Fantasy VII Snowboarding
 - The Maiden Who Travels the Planet
-- Last Order: Final Fantasy VII
-- Final Fantasy VII: Advent Children
+- [Last Order: Final Fantasy VII](/yearoffinalfantasy/ff7lo/)
+- [Final Fantasy VII: Advent Children](/yearoffinalfantasy/ff7ac/)
 - Dirge of Cerberus: Final Fantasy VII
 - Dirge of Cerberus Lost Episode: Final Fantasy VII
 - Crisis Core: Final Fantasy VII Reunion
