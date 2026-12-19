@@ -36,7 +36,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 ### [Final Fantasy VII](/yearoffinalfantasy/ff7series/)
 **Compilation**
 - **Final Fantasy VII** PSX Release
-- [Before Crisis: Final Fantasy VII](/yearoffinalfantasy/ff7bc/)
+- Before Crisis: Final Fantasy VII
 - Final Fantasy VII Snowboarding
 - The Maiden Who Travels the Planet
 - [Last Order: Final Fantasy VII](/yearoffinalfantasy/ff7lo/)
@@ -45,7 +45,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - Dirge of Cerberus Lost Episode: Final Fantasy VII
 - Crisis Core: Final Fantasy VII Reunion
 - On the Way to a Smile - Episode: Denzel
-- Final Fantasy VII (2013 Re-release)
+- [Final Fantasy VII (2013 Re-release)](/yearoffinalfantasy/ff72013/)
 - Final Fantasy VII G-Bike
 - Final Fantasy VII: On the Way to a Smile
 - Final Fantasy VII: The Kids Are Alright: A Turks Side Story
