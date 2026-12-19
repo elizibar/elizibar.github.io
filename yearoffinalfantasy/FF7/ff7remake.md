@@ -16,9 +16,9 @@ permalink: /yearoffinalfantasy/ff7remake/
 Our playthrough of Final Fantasy VII Remake predates the Year of Final Fantasy, and I started playing it on stream all the way back in 2020 right after I got a copy of it for Playstation 4. That makes this the first Final Fantasy game we've played on the channel.
 
 
-And you know what, I loved played through FF7 Remake. It's a really pretty game, and combat felt fresh and fun. I had some sky high expectations and the presentation of the game exceeded them.
+And you know what, I loved playing through FF7 Remake. It's a really pretty game, and combat felt fresh and fun. I had some sky high expectations and the presentation of the game exceeded them.
 
-I know there's been a lot of controversy out there, from day one up to the time of writing this, I still see people complaining that FF7 Remake made changes to FF7. Maybe it was a bad choice of name, because "Remake" does promise something close to the original experience. Final Fantasy 7 Reimagined might have helped with manging expectations, because that's really what this is like.
+I know there's been a lot of controversy out there, from day one up to the time of writing this, I still see people complaining that FF7 Remake made changes to FF7. Maybe it was a bad choice of name, because "Remake" does promise something close to the original experience. Final Fantasy 7 Reimagined might have helped with managing expectations, because that's really what this is like.
 
 I haven't played Rebirth yet, and I've steadfastly managed to avoid too many spoilers, so maybe this is obvious to other people by the time I write this in 2026, but by the end of Remake, I definitely felt it was an alternate take on events with a theme of defying fate. I also haven't played the chapter Intergrade added, so I don't know how that expands the story. Maybe it turns out to be a time travel story, or something by the time it's over, I'm not sure. Maybe an FF7 multiverse is going on.
 

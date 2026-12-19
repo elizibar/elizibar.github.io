@@ -6,23 +6,23 @@ permalink: /yearoffinalfantasy/ff7series/
 
 # Final Fantasy VII Series
 
-*Final Fantasy VII* (1997) is the seventh numbered Final Fantasy release, and the 8th overall if you count Mystic Quest. It's also one of the most influential RPGs that was mad. Final Fantasy VII was the Playstation roasting onto the scene and showing the world that Nintendo not only had competition, but the competition could provide visuals unlike anything anyone had seen up to that point on a console. Even other games that were doing FMV (Full-Motion Video), whether we're talking a full-on interactive movie or wild cutscenes in a game, didn't combine the interactible characters overtop of moving FMV. It really is no wonder that Square went with Sony as their platform of choice over Nintendo's offering in the 32-bit era.
+*Final Fantasy VII* (1997) is the seventh numbered Final Fantasy release, and the 8th overall if you count Mystic Quest. It's also one of the most influential RPGs that was made. Final Fantasy VII was the Playstation roasting onto the scene and showing the world that Nintendo not only had competition, but the competition could provide visuals unlike anything anyone had seen up to that point on a console. Even other games that were doing FMV (Full-Motion Video), whether we're talking a full-on interactive movie or wild cutscenes in a game, didn't combine the interactible characters overtop of moving FMV. It really is no wonder that Square went with Sony as their platform of choice over Nintendo's offering in the 32-bit era.
 
 FF7 follows Cloud Strife, an ex-SOLDIER operative turned mercenary, and a group of rebels as they confront the Shinra Electric Power Company. From the urban dystopia of Midgar, the plot soon introduces the malevolence of another SOLDIER agent named Sephiroth. These forces collide to determine the fate of the planet. The game brings cinematic storytelling with its plotline and introduces large open world and a memorable cast of characters. It has been re-release and remastered many times.
 
 Squre Enix later expanded the setting and the story with the *Compilation of Final Fantasy VII*, a multimedia project that encompasses additional games, films, and novels. More recently the *Final Fantasy VII Remake* project remade and reimagined the original storyline with higher fidelity graphics and more action-oriented gameplay.
 
-### Compilation of Final Fantasy VIII
+### Compilation of Final Fantasy VII
 
 **Before Crisis: Final Fantasy VII** (2004-2007, mobile, Japan only) is a game that focuses on the Turks in the years leading up to the story of FF7. The game was released in episodic pieces for Japanese feature phones and was never localized for the Western market.
 
-**Crisis Core: Final Fantasy VII** (2007, PSP) is a prequel centered on Zack Fair, a character that was a bit of a side-character in the original FF7's story. It expands on the Nibelheim incident that is the core of the Final Fantasy VII story and Zack’s relationship with protagonists Cloud and Aerith. Originally released for the Sony PSP, it was also remastered for modern platforms with the *Crisis Core -Final Fantasy VII- Reunion* (2022) version.
+**Crisis Core: Final Fantasy VII** (2007, PSP) is a prequel centered on Zack Fair, a character that was a bit of a side-character in the original FF7's story. It expands on the Nibelheim incident that is the core of the Final Fantasy VII story and Zack's relationship with protagonists Cloud and Aerith. Originally released for the Sony PSP, it was also remastered for modern platforms with the *Crisis Core -Final Fantasy VII- Reunion* (2022) version.
 
 #### Advent Children and Related Media
 
 **Final Fantasy VII: Advent Children** (2005) is a CGI animated film sequel to Final Fantasy VII, set two years after the events of the game. There is an expanded version named *Advent Children Complete* which includes additional material, like a short film adapted from *On the Way to a Smile*.
 
-**Last Order: Final Fantasy VII** (2005) is an anime OVA depicting the Nibelheim incident and also Zach and Cloud's escape to Midgar.
+**Last Order: Final Fantasy VII** (2005) is an anime OVA depicting the Nibelheim incident and also Zack and Cloud's escape to Midgar.
 
 **On the Way to a Smile** is a collection of short stories by Kazushige Nojima that covers the period of time between Final Fantasy VII and the Advent Children film. One of these stories was adapted into a CGI animated short film titled *On the Way to a Smile - Episode: Denzel*, which was included with the Advent Children Complete edition mentioned above.
 
@@ -40,7 +40,7 @@ Squre Enix later expanded the setting and the story with the *Compilation of Fin
 
 ### The Remake Project
 
-**Final Fantasy VII Remake** (2020) takes the first section of Final Fantasy VII and expands it out into an entire full game's experiencing, focusing on the chapter of Final Fantasy VII set entirely in the megacity of Midgar. It was followed up with a version called *Intergrade* a year later that adds a new chapter about Yuffie.
+**Final Fantasy VII Remake** (2020) takes the first section of Final Fantasy VII and expands it out into an entire full game's experience, focusing on the chapter of Final Fantasy VII set entirely in the megacity of Midgar. It was followed up with a version called *Intergrade* a year later that adds a new chapter about Yuffie.
 
 **Final Fantasy VII Rebirth** (2024) is the direct sequel to Remake.
 
@@ -50,7 +50,7 @@ Squre Enix later expanded the setting and the story with the *Compilation of Fin
 
 **Final Fantasy VII Ever Crisis** (2023-2026, mobile) is a gacha-style game (the first I've ever played!) that retells stories from across all of Final Fantasy VII including new material about the start of Sephiroth's career. It sadly was shutdown in October 2026, so we barely got to experience it as part of the Year of Final Fantasy.
 
-**Final Fantasy VII: The First Soldier** (2021-2023, mobile) was a battle-royale kind of game set in the early days of SOLDIER. It was also shutdown..
+**Final Fantasy VII: The First Soldier** (2021-2023, mobile) was a battle royale kind of game set in the early days of SOLDIER. It was also shutdown.
 
 There are other releases for mobile out there, that will have their own pages, this list is just getting a bit long..
 
