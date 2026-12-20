@@ -41,9 +41,9 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - The Maiden Who Travels the Planet
 - [Last Order: Final Fantasy VII](/yearoffinalfantasy/ff7lo/)
 - [Final Fantasy VII: Advent Children](/yearoffinalfantasy/ff7ac/)
-- Dirge of Cerberus: Final Fantasy VII
-- Dirge of Cerberus Lost Episode: Final Fantasy VII
-- Crisis Core: Final Fantasy VII Reunion
+- [Dirge of Cerberus: Final Fantasy VII](/yearoffinalfantasy/ff7doc/)
+- [Dirge of Cerberus Lost Episode: Final Fantasy VII](/yearoffinalfantasy/ff7docle/)
+- [Crisis Core: Final Fantasy VII Reunion](/yearoffinalfantasy/ff7ccr/)
 - [On the Way to a Smile - Episode: Denzel](/yearoffinalfantasy/ff7denzel/)
 - [Final Fantasy VII (2013 Re-release)](/yearoffinalfantasy/ff72013/)
 - [Final Fantasy VII G-Bike](/yearoffinalfantasy/ff7gbike/)
@@ -117,8 +117,8 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - Platinum Demo - Final Fantasy XV
 - Final Fantasy XV Episode Duscae
 
-### Final Fantasy XVI
-- Final Fantasy XVI
+### [Final Fantasy XVI](/yearoffinalfantasy/ff16series/)
+- [Final Fantasy XVI](/yearoffinalfantasy/ff16/)
 - **Mythos: Final Fantasy XVI** (M. J. Gallagher)
 
 ### Final Fantasy Tactics
