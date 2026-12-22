@@ -72,8 +72,8 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - [Final Fantasy VIII Remastered](/yearoffinalfantasy/ff8r/)
 - **SeeD: The Beginning** (M. J. Gallagher)
 
-### Final Fantasy IX
-- **Final Fantasy IX**
+### [Final Fantasy IX](/yearoffinalfantasy/ff9series/)
+- [Final Fantasy IX](/yearoffinalfantasy/ff9/)
 
 ### Final Fantasy X
 - **Final Fantasy X HD Remaster**
