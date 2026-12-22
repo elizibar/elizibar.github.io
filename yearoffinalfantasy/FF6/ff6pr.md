@@ -6,6 +6,11 @@ permalink: /yearoffinalfantasy/ff6pr/
 
 # Final Fantasy VI Pixel Remaster
 
+<figure style="float: right; margin: 0 0 20px 20px; width: 260px;">
+  <img src="/assets/images/FF/ff6.gif" alt="Mog from Final Fantasy VI" style="width: 100%; border-radius: 8px;">
+  <figcaption><strong>Mog the coolest Moogle</strong><br>From Final Fantasy VI</figcaption>
+</figure>
+
 **System**: Steam (PC)  
 **Release Date**: February 23, 2022  
 **Related Sub-Series**: [Final Fantasy VI Series](/yearoffinalfantasy/ff6series/)  
