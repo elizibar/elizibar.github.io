@@ -6,7 +6,7 @@ permalink: /yearoffinalfantasy/
 
 # The Year of Final Fantasy
 
-The community decided in late 2025, while we were doing Final Fantasy XII and then Final fantasy XVI that we would power on through every Final Fantasy game. I added on other media, like the various Final Fantasy animated series and the side-games. It's a journey of discovery, and by that I mean every time I turn around I discover that there's more Final Fantasy out there to experience.
+The community decided in late 2025, while we were doing Final Fantasy XII and then Final Fantasy XVI that we would power on through every Final Fantasy game. I added on other media, like the various Final Fantasy animated series and the side-games. It's a journey of discovery, and by that I mean every time I turn around I discover that there's more Final Fantasy out there to experience.
 
 As we've gone alone, I've asked the community for guidance on how to proceed and here are the [Decisions made by the Community](/yearoffinalfantasy/decisions/).
 
