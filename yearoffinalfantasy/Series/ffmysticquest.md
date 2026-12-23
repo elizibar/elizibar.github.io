@@ -20,7 +20,7 @@ The title changes by region, which still causes occasional confusion:
 
 In Europe they chose the name to tie the game to the first Seiken Densetsu game (Final Fantasy Adventure in the US) which was released as Mystic Quest in European markets. Only the North American/US version shows the words "FINAL FANTASY" on the title screen.
 
-FFMQ was later ported to the Wii and Wii U Virtual Consoles, but I can't find evidence of any other ports. Unlike its contemporary releases, there is no Pixel Remaster or similar version of FFMQ with an updated presentation.
+FFMQ was later ported to the Wii (Japan only) and Wii U Virtual Consoles, but I can't find evidence of any other ports. Unlike its contemporary releases, there is no Pixel Remaster or similar version of FFMQ with an updated presentation.
 
 # Games
 
