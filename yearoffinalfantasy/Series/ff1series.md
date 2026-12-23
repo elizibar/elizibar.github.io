@@ -42,7 +42,7 @@ Stranger of Paradise: Final Fantasy Origin is an action-RPG spin-off of Final Fa
 
 - [Final Fantasy Pixel Remaster](/yearoffinalfantasy/ff1pr/)  
 - **Stranger of Paradise Final Fantasy Origin**
-- **Final Fantasy I * II * III: Memory of Heroes**
+- **Final Fantasy I \* II \* III: Memory of Heroes**
 - **Unofficial Manga**
 
 ### Links

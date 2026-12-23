@@ -6,11 +6,11 @@ permalink: /yearoffinalfantasy/ff7series/
 
 # Final Fantasy VII Series
 
-*Final Fantasy VII* (1997) is the seventh numbered Final Fantasy release, and the 8th overall if you count Mystic Quest. It's also one of the most influential RPGs that was made. Final Fantasy VII was the Playstation roasting onto the scene and showing the world that Nintendo not only had competition, but the competition could provide visuals unlike anything anyone had seen up to that point on a console. Even other games that were doing FMV (Full-Motion Video), whether we're talking a full-on interactive movie or wild cutscenes in a game, didn't combine the interactible characters overtop of moving FMV. It really is no wonder that Square went with Sony as their platform of choice over Nintendo's offering in the 32-bit era.
+*Final Fantasy VII* (1997) is the seventh numbered Final Fantasy release, and the 8th overall if you count Mystic Quest. It's also one of the most influential RPGs that was made. Final Fantasy VII was the Playstation roaring onto the scene and showing the world that Nintendo not only had competition, but the competition could provide visuals unlike anything anyone had seen up to that point on a console. Even other games that were doing FMV (Full-Motion Video), whether we're talking a full-on interactive movie or wild cutscenes in a game, didn't combine the interactible characters overtop of moving FMV. It really is no wonder that Square went with Sony as their platform of choice over Nintendo's offering in the 32-bit era.
 
-FF7 follows Cloud Strife, an ex-SOLDIER operative turned mercenary, and a group of rebels as they confront the Shinra Electric Power Company. From the urban dystopia of Midgar, the plot soon introduces the malevolence of another SOLDIER agent named Sephiroth. These forces collide to determine the fate of the planet. The game brings cinematic storytelling with its plotline and introduces large open world and a memorable cast of characters. It has been re-release and remastered many times.
+FF7 follows Cloud Strife, an ex-SOLDIER operative turned mercenary, and a group of rebels as they confront the Shinra Electric Power Company. From the urban dystopia of Midgar, the plot soon introduces the malevolence of another SOLDIER agent named Sephiroth. These forces collide to determine the fate of the planet. The game brings cinematic storytelling with its plotline and introduces large open world and a memorable cast of characters. It has been re-released and remastered many times.
 
-Squre Enix later expanded the setting and the story with the *Compilation of Final Fantasy VII*, a multimedia project that encompasses additional games, films, and novels. More recently the *Final Fantasy VII Remake* project remade and reimagined the original storyline with higher fidelity graphics and more action-oriented gameplay.
+Square Enix later expanded the setting and the story with the *Compilation of Final Fantasy VII*, a multimedia project that encompasses additional games, films, and novels. More recently the *Final Fantasy VII Remake* project remade and reimagined the original storyline with higher fidelity graphics and more action-oriented gameplay.
 
 ### Compilation of Final Fantasy VII
 
@@ -20,7 +20,7 @@ Squre Enix later expanded the setting and the story with the *Compilation of Fin
 
 #### Advent Children and Related Media
 
-**Final Fantasy VII: Advent Children** (2005) is a CGI animated film sequel to Final Fantasy VII, set two years after the events of the game. There is an expanded version named *Advent Children Complete* which includes additional material, like a short film adapted from *On the Way to a Smile*.
+**Final Fantasy VII: Advent Children** (2005) is a CGI animated film sequel to Final Fantasy VII, set two years after the events of the game. There is an expanded version named *Advent Children Complete* which includes additional material, such as a short film adapted from the Denzel story in *On the Way to a Smile*.
 
 **Last Order: Final Fantasy VII** (2005) is an anime OVA depicting the Nibelheim incident and also Zack and Cloud's escape to Midgar.
 
