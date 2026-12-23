@@ -92,6 +92,6 @@ The community decided we would **Dirge the Cerberus** next.
 
 The community decided we would help the Nero family out at the end of Final Fantasy IX.
 
-![Decision 13](/assets/images/FF/YOFF/decision14.png){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}
+![Decision 14](/assets/images/FF/YOFF/decision14.png){:width="30%" style="display: block; margin: 20px auto; border: 1px solid #ddd; border-radius: 8px;"}
 
 [Return to the Year of Final Fantasy](/yearoffinalfantasy/)
