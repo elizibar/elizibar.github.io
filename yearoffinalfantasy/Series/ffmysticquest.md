@@ -6,21 +6,21 @@ permalink: /yearoffinalfantasy/ffmqseries/
 
 # Final Fantasy Mystic Quest
 
-*Final Fantasy Mystic Quest* was released in 1992 for the SNES. It was designed to be a starter RPG, or a beginner friendly experience, aimed at the North American market. The idea was to produce something to help people acclimate to the JRPG style of game, with simpler rules, simpler combat, and a smaller party.
+*Final Fantasy Mystic Quest* was released in 1992 for the SNES in North America. The puts it as the 5th game in the Final Fantasy series, edging out Final Fantasy V by a couple of months. This led to a bit of a joke while we were streaming some of these games, because I kept calling Final Fantasy VI the "real" Final Fantasy VII.
 
-And here's another bit of trivia: FFMQ was the first *Final Fantasy* game released in Europe.
+The intention for Mystic Quest was to be a beginner RPG, primarily developed to grow the North American RPG market by giving players a simpler experience in the hopes that they would learn to enjoy the JPRG genre. It's debatable if the game had any of its intended effects.
 
 ### Naming and Release History
 
-The title changes by region, which still causes occasional confusion:
+The game's initial releases used a variety of names, one for each major market.
 
 - North America: *Final Fantasy Mystic Quest* (sometimes styled *Final Fantasy: Mystic Quest*)
 - Japan: *Final Fantasy USA: Mystic Quest* (released almost a year later)
 - Europe / PAL: *Mystic Quest Legend*
 
-In Europe they chose the name to tie the game to the first Seiken Densetsu game (Final Fantasy Adventure in the US) which was released as Mystic Quest in European markets. Only the North American/US version shows the words "FINAL FANTASY" on the title screen.
+The name "Mystic Quest Legend" was chosen in Europe to tie the game to the first Seiken Densetsu game, which was released as Mystic Quest in European markets. Of the three releases, only the US / North American version shows the words "Final Fantasy" on the title screen.
 
-FFMQ was later ported to the Wii (Japan only) and Wii U Virtual Consoles, but I can't find evidence of any other ports. Unlike its contemporary releases, there is no Pixel Remaster or similar version of FFMQ with an updated presentation.
+FFMQ was later ported to the Virtual Console for the Wii (Japan Only) and Wii U. I can't find evidence of any other ports, and unlike the other SNES-era Final Fantasy games there is no Pixel Remaster or similar updated version available.
 
 # Games
 
