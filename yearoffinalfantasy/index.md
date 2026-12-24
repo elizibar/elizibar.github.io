@@ -147,7 +147,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - **Chocobo GP**
 - **Final Fantasy Dimensions**
 - **Final Fantasy Explorers**
-- FF Block Breaker (aka FF Brick Breaker)
+- [FF Block Breaker](/yearoffinalfantasy/ffbb/) (aka FF Brick Breaker)
 - Final Fantasy: The Spirits Within
 - **Final Fantasy: Unlimited**
 
