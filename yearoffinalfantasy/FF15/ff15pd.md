@@ -13,7 +13,13 @@ permalink: /yearoffinalfantasy/ff15pd/
 
 ### Verdict
 
-To Do
+This gameplay experience was a bit of an experiment on my part. The *Platinum Demo* is a delisted demo for *Final Fantasy XV* that has a different gameplay experience compared to the original game. Since it was around the 10th anniversary of FF15's release, I thought it might be interesting to give it a try.
+
+Without much prep work, and no testing, I found a way to get it running via an emulator.
+
+It started out curiously and hopeful enough, but writing this a few weeks later all I can remember are the glitchy graphics which I'm sure we can attribute to the emulation layer. The glitches seem like they could cause a headache or worse in a person, so I'm not sure I'll put the video up on YouTube. It just doesn't seem like a safe experience to share.
+
+It's a shame that the experience wasn't playable, because I was looking forward to trying this out. Maybe we'll try it again in the future sometime.
 
 ### YouTube Links
 
