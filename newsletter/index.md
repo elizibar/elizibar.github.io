@@ -12,6 +12,9 @@ A place to ramble about games, streams, movies, and whatever else without it get
 
 ## Issues
 
+* **[Issue 6 - The Bells are Jingly](/newsletter/2026-12-23-issue-6)** December 23, 2026
+  We've all gotten the gift of preserved Gremlins this week, along with some shut down news, Final Fantasy plans, and Christmas movies.
+
 * **[Issue 5 - Too Much Final Fantasy](/newsletter/2026-12-16-issue-5)** December 16, 2026
   Let's explore just how much Final Fantasy media I am presently consuming.
   
