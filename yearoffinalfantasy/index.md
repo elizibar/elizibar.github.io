@@ -106,12 +106,12 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 ### Final Fantasy XIV
 - **Final Fantasy XIV**
 
-### Final Fantasy XV
+### [Final Fantasy XV](/yearoffinalfantasy/ff15series/)
 - **Final Fantasy XV**
 - **Final Fantasy XV: Pocket Edition**
 - **A King's Tale: Final Fantasy XV**
-- Platinum Demo - Final Fantasy XV
-- Final Fantasy XV Episode Duscae
+- [Platinum Demo - Final Fantasy XV](/yearoffinalfantasy/ff15pd/)
+- [Final Fantasy XV Episode Duscae](/yearoffinalfantasy/ff15ed/)
 
 ### [Final Fantasy XVI](/yearoffinalfantasy/ff16series/)
 - [Final Fantasy XVI](/yearoffinalfantasy/ff16/)
@@ -132,8 +132,8 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 ### [Final Fantasy Mystic Quest](/yearoffinalfantasy/ffmqseries/)
 - [Final Fantasy Mystic Quest](/yearoffinalfantasy/ffmq/)
 
-### Final Fantasy Resonance
-- Final Fantasy Resonance Demo
+### [Final Fantasy Resonance](/yearoffinalfantasy/ffrseries/)
+- [Final Fantasy Resonance Demo](/yearoffinalfantasy/ffrdemo/)
 - **Final Fantasy Resonance**
 
 ### Other
