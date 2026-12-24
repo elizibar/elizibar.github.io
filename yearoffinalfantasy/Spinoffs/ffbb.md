@@ -22,7 +22,7 @@ This is an interesting little title. I was trying to find a demo version of Befo
 
 With that preface done, I found it surprisingly fun.
 
-At its hear this is a Breakout or Arkanoid clone with a pile of entertaining power-ups. The big surprise to me was being able to move the paddle in four directions instead of only left and right. Not being a seasoned Breakout pro, I'm not sure if this is a common thing in the genre but it made *Final Fantasy Brick Breaker* (also called Block Breaker) feel fresh compared just playing Breakout.
+At its heart this is a Breakout or Arkanoid clone with a pile of entertaining power-ups. The big surprise to me was being able to move the paddle in four directions instead of only left and right. Not being a seasoned Breakout pro, I'm not sure if this is a common thing in the genre but it made *Final Fantasy Brick Breaker* (also called Block Breaker) feel fresh compared to just playing Breakout.
 
 This game has three stages (or boards if we want to go super old school terminology), each with a different background image with art of a Final Fantasy character. This might be a demo build, or the first part of a set of these games. It's not clear because there's just not enough information available. The title screen does call it Part 1.
 
