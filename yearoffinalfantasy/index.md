@@ -117,9 +117,9 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - [Final Fantasy XVI](/yearoffinalfantasy/ff16/)
 - **Mythos: Final Fantasy XVI** (M. J. Gallagher)
 
-### Final Fantasy Tactics
+### [Final Fantasy Tactics](/yearoffinalfantasy/fftseries/)
 - **Final Fantasy Tactics**
-- Final Fantasy Tactics: The Ivalice Chronicles
+- [Final Fantasy Tactics: The Ivalice Chronicles](/yearoffinalfantasy/fftic/)
 - **Final Fantasy Tactics Advance**
 - **Final Fantasy Tactics A2: Grimoire of the Rift**
 - **Vagrant Story**
