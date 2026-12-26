@@ -71,7 +71,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 ### [Final Fantasy IX](/yearoffinalfantasy/ff9series/)
 - [Final Fantasy IX](/yearoffinalfantasy/ff9/)
 
-### Final Fantasy X
+### [Final Fantasy X](/yearoffinalfantasy/ff10series/)
 - **Final Fantasy X HD Remaster**
 - **Final Fantasy X-2 HD Remaster**
 
