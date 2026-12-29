@@ -4,6 +4,11 @@ layout: default
 permalink: /yearoffinalfantasy/ff5pr/
 ---
 
+<figure style="float: right; margin: 0 0 20px 20px; width: 260px;">
+  <img src="/assets/images/FF/ff5.gif" alt="Syldra (sort of) from FF5" style="width: 100%; border-radius: 8px;">
+  <figcaption><strong>The world's worst Syldra doodle</strong><br>From Final Fantasy V</figcaption>
+</figure>
+
 # Final Fantasy V Pixel Remaster
 
 **System**: Steam (PC)  
