@@ -4,6 +4,11 @@ layout: default
 permalink: /yearoffinalfantasy/ffmq/
 ---
 
+<figure style="float: right; margin: 0 0 20px 20px; width: 260px;">
+  <img src="/assets/images/FF/ffmq.gif" alt="Phoebe from Mystic Quest" style="width: 100%; border-radius: 8px;">
+  <figcaption><strong>Phoebe based on her European art</strong><br>From Mystic Quest</figcaption>
+</figure>
+
 # Final Fantasy Mystic Quest
 
 **System**: Super NES  
