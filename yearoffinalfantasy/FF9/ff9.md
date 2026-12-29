@@ -47,7 +47,7 @@ One last note, the version of the game I played, available on Steam, is just cal
 
 ### Order
 **Previous Game**: [Final Fantasy VIII Remastered](/yearoffinalfantasy/ff8r/)  
-**Next Game**: TBD
+**Next Game**: [Final Fantasy X HD Remaster](/yearoffinalfantasy/ff10r/)
 
 ### Links
 

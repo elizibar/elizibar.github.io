@@ -72,7 +72,7 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - [Final Fantasy IX](/yearoffinalfantasy/ff9/)
 
 ### [Final Fantasy X](/yearoffinalfantasy/ff10series/)
-- **Final Fantasy X HD Remaster**
+- [Final Fantasy X HD Remaster](/yearoffinalfantasy/ff10/)
 - **Final Fantasy X-2 HD Remaster**
 
 ### Final Fantasy XI
@@ -149,6 +149,6 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - **Final Fantasy Explorers**
 - [FF Block Breaker](/yearoffinalfantasy/ffbb/) (aka FF Brick Breaker)
 - Final Fantasy: The Spirits Within
-- **Final Fantasy: Unlimited**
+- [Final Fantasy: Unlimited](/yearoffinalfantasy/ffushow/)
 
 More to come... probably.
