@@ -12,6 +12,9 @@ A place to ramble about games, streams, movies, and whatever else without it get
 
 ## Issues
 
+* **[Issue 7 - 2027 Approaches](/newsletter/2026-12-30-issue-7)** December 30, 2026
+  We started Final Fantasy X, I survived the first episode of Final Fantasy: Unlimited, and watched a whole bunch of Christmas movies.
+
 * **[Issue 6 - The Bells are Jingly](/newsletter/2026-12-23-issue-6)** December 23, 2026
   We've all gotten the gift of preserved Gremlins this week, along with some shut down news, Final Fantasy plans, and Christmas movies.
 
