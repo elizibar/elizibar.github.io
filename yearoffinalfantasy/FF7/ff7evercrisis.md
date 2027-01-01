@@ -21,11 +21,13 @@ As I mentioned, I've never played a gacha game before, so I wasn't really sure w
 
 Ever Crisis aimed to tell the entire story of the Compilation of Final Fantasy VII, starting with the original FF7, and expanding out to include prequel and sequel material. It has its own original story as well, the First Soldier section of the game, which I've seen attributed to originally being the story mode of The First Soldier cellphone game.
 
-t told the story with varying degrees of success. The Ever Crisis version of Final Fantasy VII and Crisis Core were the Cliffs Notes versions. We'd just played FF7, so that was fresh in memory, but this was the first I'd seen of the Crisis Core story. As the game wound down, they also published out a story arc based on Before Crisis. Getting to experience these stories in this way was neat, but it's no substitute for the real versions.
+It told the story with varying degrees of success. The Ever Crisis version of Final Fantasy VII and Crisis Core were the Cliffs Notes versions. We'd just played FF7, so that was fresh in memory, but this was the first I'd seen of the Crisis Core story. As the game wound down, they also published out a story arc based on Before Crisis. Getting to experience these stories in this way was neat, but it's no substitute for the real versions.
+
 One thing that stood out as real strange was the Advent Children section. Rather than building out some cutscenes and interspersing them with combat, the game just played the movie for us and cut combat into it. I was afraid to stream those cutscenes for fear of a copyright strike from the film studio side of the universe.
+
 The wholly new material, in the two The First Soldier chapters, was interesting in the exploration and depth it provided to the backstory of the FF7 universe. The first part explores the aftermath of one of Shinra's invasions, with them setting up a Mako reactor. The second part sends the cast to a lost city in Wutai. Both are great explorations of the world. Unfortunately for me, I didn't enjoy a lot of this writing. It got better the longer it went, but I didn't initially find the cast of characters endearing and it felt a little too silly. Towards the end, seeing the change in Sephiroth really helped to put his character in perspective, which I did like.
 
-The soudntrack borrowed heavily from Final Fantasy VII, which doesn't seem like a surprise. It had some great remixes and was a jam.
+The soundtrack borrowed heavily from Final Fantasy VII, which doesn't seem like a surprise. It had some great remixes and was a jam.
 
 The art design was superb. I liked all the different outfits you could pick for characters, like a Marching Band style look for Cait Sith or Tifa wearing clothes modeled after her martial arts mentor.
 
