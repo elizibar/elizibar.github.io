@@ -8,7 +8,7 @@ permalink: /yearoffinalfantasy/fftseries/
 
 Starting with *Final Fantasy Tactics* (1997), the Tactics series of games are a family of RPGs that combine Final Fantasy aesthetics, RPG mechanics, and tactical battles.
 
-The first FFT was released by Square for the Playstation. Set in the world of Ivalice, it follows young nobleman Ramza Beoulve during a civil war in his home land of Ivalice.  The game is known for its deep job system and its politically complex story compared to most other Final Fantasy games.
+The first FFT was released by Square for the Playstation. Set in the world of Ivalice, it follows young nobleman Ramza Beoulve during a civil war in his homeland of Ivalice.  The game is known for its deep job system and its politically complex story compared to most other Final Fantasy games.
 
 Final Fantasy Tactics not only started a series of games with its name, but inspired a shared setting with Final Fantasy XII.
 
@@ -28,7 +28,7 @@ The Tactics series continued onto Nintendo's handheld game consoles.
 
 **Final Fantasy Tactics Advance** (2003, Game Boy Advance) is set in a fantastical dream version of Ivalice created by imagination and a magical book. It follows a group of children brought into this dream Ivalice and has a generally lighter tone than the original FFT.
 
-Also released in 2003 was a tie-in audio drama based on Advanced, released on four CDs.
+Also released in 2003 was a tie-in audio drama based on Advance, released on four CDs.
 
 **Final Fantasy Tactics A2: Grimoire of the Rift** (2007, Nintendo DS) is a follow-up to Advance. It returns to Ivalice with a new protagonist and story, adding additional jobs and some new mechanics.
 
