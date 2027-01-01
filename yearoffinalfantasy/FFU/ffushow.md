@@ -8,7 +8,7 @@ permalink: /yearoffinalfantasy/ffushow/
 
 **System**: Series (DVD)  
 **Release Date**: October 2, 2001  
-**Related Sub-Series**: [Final Fantasy: Unlimted](/yearoffinalfantasy/ffuseries/)   
+**Related Sub-Series**: [Final Fantasy: Unlimted](/yearoffinalfantasy/ffuseries/)  
 **Date Played**: December 28, 2026 through TBD  
 
 ### Verdict
