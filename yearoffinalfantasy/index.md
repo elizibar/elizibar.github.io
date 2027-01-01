@@ -63,6 +63,10 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 **Unofficial / fan (M. J. Gallagher)**
 - **Norse Myths That Inspired Final Fantasy VII**
 - [Greek Myths That Inspired Final Fantasy VII](/yearoffinalfantasy/ff7greekmyths/)
+- **The Nibelheim Incident**
+- **Final Fantasy VII: A New Threat**
+- **Final Fantasy VII: The Man in the Black Cloak**
+- **Final Fantasy VII: The Cetran Legacy**
 
 ### [Final Fantasy VIII](/yearoffinalfantasy/ff8series/)
 - [Final Fantasy VIII Remastered](/yearoffinalfantasy/ff8r/)
@@ -83,10 +87,10 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - **Final Fantasy XII: Revenant Wings**
 
 ### Ivalice Alliance
-- Final Fantasy XII: The Zodiac Age
+- [Final Fantasy XII: The Zodiac Age](/yearoffinalfantasy/ff12/)
 - **Final Fantasy XII: Revenant Wings**
 - **Final Fantasy Tactics**
-- Final Fantasy Tactics: The Ivalice Chronicles
+- [Final Fantasy Tactics: The Ivalice Chronicles](/yearoffinalfantasy/fftic/)
 - **Final Fantasy Tactics Advance**
 - **Final Fantasy Tactics A2: Grimoire of the Rift**
 - **Vagrant Story**
@@ -148,7 +152,8 @@ As we've gone alone, I've asked the community for guidance on how to proceed and
 - **Final Fantasy Dimensions**
 - **Final Fantasy Explorers**
 - [FF Block Breaker](/yearoffinalfantasy/ffbb/) (aka FF Brick Breaker)
-- Final Fantasy: The Spirits Within
+- [Final Fantasy: The Spirits Within](/yearoffinalfantasy/ffsw/)
 - [Final Fantasy: Unlimited](/yearoffinalfantasy/ffushow/)
+- **FF Unlimited with a U** (https://keitaiwiki.com/wiki/Final_Fantasy:_Unlimited_with_U)
 
 More to come... probably.
